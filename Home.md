@@ -1,6 +1,3 @@
-Home
-====
-
 Welcome to the backbone-viewmanager wiki!
 
 View Manager is a minimal, slightly opinionated Backbone plugin to simplify view rendering and life cycle management.  The goals of View Manager include:

@@ -1,5 +1,3 @@
-# Usage
-
 ## <a name="overview"></a>Overview
 View Manager enhances the existing Backbone.View classs with a simple API without altering its' existing behavior.  To this point there are two significant aspects of the plugin important to understand.
 
