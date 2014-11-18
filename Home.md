@@ -8,4 +8,4 @@ View Manager is a minimal, slightly opinionated Backbone plugin to simplify view
 
 ## Table of contents
 
-* [Usage](usage.md)
+* [Usage](usage)
