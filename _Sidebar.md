@@ -1,3 +1,3 @@
 **Getting started**
 
-* [[Installation]]
+* [[Usage]]
