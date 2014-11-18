@@ -9,3 +9,5 @@ View Manager is a minimal, slightly opinionated Backbone plugin to simplify view
 ## Table of contents
 
 * [Usage](usage)
+* [Slide Presentation](http://slides.com/nicknance/viewmanager/live)
+* [API](api)
