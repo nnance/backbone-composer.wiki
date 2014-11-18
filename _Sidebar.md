@@ -1,5 +1,5 @@
 **Getting started**
 
 * [[Usage]]
-* [slides](http://slides.com/nicknance/viewmanager/live)
-* [[api]]
+* [Slides](http://slides.com/nicknance/viewmanager#/)
+* [[API]]
