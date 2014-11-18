@@ -5,3 +5,7 @@ View Manager is a minimal, slightly opinionated Backbone plugin to simplify view
 * Manage view life cycle to minimize memory leaks
 * Simplify the management of child views / subviews
 * Restore the state of the DOM after re-rendering
+
+## Table of contents
+
+* [Usage](usage.md)
