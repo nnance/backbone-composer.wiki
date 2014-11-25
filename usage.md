@@ -1,22 +1,22 @@
 ## <a name="overview"></a>Overview
-View Manager enhances the existing Backbone.View classs with a simple API without altering its' existing behavior.  To this point there are two significant aspects of the plugin important to understand.
+Composer enhances the existing Backbone.View classs with a simple API without altering its' existing behavior.  To this point there are two significant aspects of the plugin important to understand.
 
 * [Rendering](#rendering)
 * [Subviews](#subviews)
 * [Life Cycle](#lifecycle)
 
 ## <a name="rendering"></a>Rendering
-View Manager provides an implementation of the render function that isn't provided by default in Backbone.  View Manager mostly provides this implementation as a way to remove boilerplate code.  The additional features of the plugin can be used even if you elect to override the provided rendering implementation.  However, it is likely you will find the benefits of its render implementation to be useful.  The benefits include:
+Composer provides an implementation of the render function that isn't provided by default in Backbone.  Composer mostly provides this implementation as a way to remove boilerplate code.  The additional features of the plugin can be used even if you elect to override the provided rendering implementation.  However, it is likely you will find the benefits of its render implementation to be useful.  The benefits include:
 
 ### Templating
-If you assign a template function to the view, View Manager will use the template function to establish the DOM for the view. For example:
+If you assign a template function to the view, Composer will use the template function to establish the DOM for the view. For example:
 ```
 Backbone.View.extend({
   template: JST['templates/index.ejs'],
   ...
 });
 ```
-View Manager doesn't handle the loading of the template or make any assumptions on how the template is loaded.  It does require that the template is defined as a function.  It is recommend that you use a template system that is pre-compiled.
+Composer doesn't handle the loading of the template or make any assumptions on how the template is loaded.  It does require that the template is defined as a function.  It is recommend that you use a template system that is pre-compiled.
 
 ### Removing the div wrapper
 By default Backbone wraps all views with a div tag. This can cause confusion and create unexpected DOM elements.  Backbone's solution to this problem requires elements of the template being defined in the view code.  In many situations this solution isn't desirable.
@@ -34,9 +34,9 @@ If you want to set this value globally you can do something like this:
 Backbone.View.prototype.attachToTemplate = true;
 ```
 ### Serializing View Data
-In Backbone there are many ways to hidrate a view with data.  ViewManager promotes the use of a serializeData function as good approach to clearly defining the required data structure required by the template.
+In Backbone there are many ways to hidrate a view with data.  Composer promotes the use of a serializeData function as good approach to clearly defining the required data structure required by the template.
 
-By implementing a serializeData function in a view, ViewManager will use the results of this function as the input to the template function.  A simple example would be:
+By implementing a serializeData function in a view, Composer will use the results of this function as the input to the template function.  A simple example would be:
 ```
 Backbone.View.extend({
   serializeData: function() {
@@ -45,7 +45,7 @@ Backbone.View.extend({
 });
 ```
 ### Rendering hooks
-When using the ViewManager render function the view will fire a rendered event once the view has completed rendering to the DOM and it's sub views are restored.
+When using the Composer render function the view will fire a rendered event once the view has completed rendering to the DOM and it's sub views are restored.
 
 Also ViewManage will call an onRender function if it is implemented.  This allows for a common use case of jquery pluggins that need to be initialized after the template has been rendered.  For example:
 ```
@@ -59,9 +59,9 @@ Backbone.View.extend({
 
 ## <a name="subviews"></a>Subviews
 
-View Manager provides functions for adding and removing subviews to a parent view to facility life cycle management and restoring the view during rerendering.
+Composer provides functions for adding and removing subviews to a parent view to facility life cycle management and restoring the view during rerendering.
 
-One of the more complicated aspects of Backbone is managing the life cycles of views in a way that doesn't cause memory leaks.  View Manager address this problem with a few basic capabilities:
+One of the more complicated aspects of Backbone is managing the life cycles of views in a way that doesn't cause memory leaks.  Composer address this problem with a few basic capabilities:
 
 * [Adding Subviews](#addsubviews)
 * [Removing Subviews](#removeviews)
@@ -70,7 +70,7 @@ One of the more complicated aspects of Backbone is managing the life cycles of v
 
 #### addSubView
 
-The primary way to add subviews to a parent is to call the ViewManager function this.addSubView with an option object. The view property is the only required property in the option object. All views added via addSubView will automatically be removed from the DOM and removed from memory when the parent view closes.  A common use case includes:
+The primary way to add subviews to a parent is to call the Composer function this.addSubView with an option object. The view property is the only required property in the option object. All views added via addSubView will automatically be removed from the DOM and removed from memory when the parent view closes.  A common use case includes:
 ```
 showItems: function() {
   this.collection.forEach(function(model){
@@ -120,11 +120,11 @@ There are two key areas to the life cycle of Backbone views.  Closing and render
 
 When calling close on a view it will automatically remove all of it's subviews and will also fire a close event.  This event is monitored by it's parent so that it will be removed up the view chain.
 
-When a view has subviews and needs to be entirely rerendered, Backbone requires this to be handled manually.  View Manager provides this management automatically by adding the subview DOM back to the parent DOM before inserting into the document.
+When a view has subviews and needs to be entirely rerendered, Backbone requires this to be handled manually.  Composer provides this management automatically by adding the subview DOM back to the parent DOM before inserting into the document.
 
 #### Life Cycle Hooks
 
-When using the ViewManager subview functions the view will fire a shown event once the view has added to the parent's DOM.  Also ViewManage will call an onShown function if it is implemented.  
+When using Composer subview functions the view will fire a shown event once the view has added to the parent's DOM.  Also ViewManage will call an onShown function if it is implemented.  
 
 When a view is closed it will call an onClose function if implemented just before it is removed from the parent.  It will also fire a closed event once the view has been completely removed.
 

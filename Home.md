@@ -1,6 +1,6 @@
-Welcome to the backbone-viewmanager wiki!
+Welcome to the backbone-composer wiki!
 
-View Manager is a minimal, slightly opinionated Backbone plugin to simplify view rendering and life cycle management.  The goals of View Manager include:
+Composer is a minimal, slightly opinionated Backbone plugin to simplify view rendering and life cycle management.  The goals of Composer include:
 * Minimize boilerplate view code
 * Manage view life cycle to minimize memory leaks
 * Simplify the management of child views / subviews
@@ -9,5 +9,5 @@ View Manager is a minimal, slightly opinionated Backbone plugin to simplify view
 ## Table of contents
 
 * [Usage](usage)
-* [Slide Presentation](http://slides.com/nicknance/viewmanager/)
+* [Slide Presentation](http://slides.com/nicknance/composer/)
 * [API](api)

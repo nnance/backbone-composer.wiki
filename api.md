@@ -42,9 +42,9 @@ to perform some work after the view is added to the DOM you can implement a
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js">backbone.viewmanager.js</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js">backbone.composer.js</a>
 <span>, </span>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js#L102">lineno 102</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js#L102">lineno 102</a>
 </li>
 </ul></dd>
 </dl>
@@ -63,9 +63,9 @@ before removing from the DOM.</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js">backbone.viewmanager.js</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js">backbone.composer.js</a>
 <span>, </span>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js#L245">lineno 245</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js#L245">lineno 245</a>
 </li>
 </ul></dd>
 </dl>
@@ -81,9 +81,9 @@ before removing from the DOM.</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js">backbone.viewmanager.js</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js">backbone.composer.js</a>
 <span>, </span>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js#L211">lineno 211</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js#L211">lineno 211</a>
 </li>
 </ul></dd>
 </dl>
@@ -99,9 +99,9 @@ before removing from the DOM.</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js">backbone.viewmanager.js</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js">backbone.composer.js</a>
 <span>, </span>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js#L166">lineno 166</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js#L166">lineno 166</a>
 </li>
 </ul></dd>
 </dl>
@@ -117,9 +117,9 @@ before removing from the DOM.</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js">backbone.viewmanager.js</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js">backbone.composer.js</a>
 <span>, </span>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js#L89">lineno 89</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js#L89">lineno 89</a>
 </li>
 </ul></dd>
 </dl>
@@ -156,9 +156,9 @@ will be removed from the DOM.</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js">backbone.viewmanager.js</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js">backbone.composer.js</a>
 <span>, </span>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js#L197">lineno 197</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js#L197">lineno 197</a>
 </li>
 </ul></dd>
 </dl>
@@ -174,9 +174,9 @@ will be removed from the DOM.</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js">backbone.viewmanager.js</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js">backbone.composer.js</a>
 <span>, </span>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js#L174">lineno 174</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js#L174">lineno 174</a>
 </li>
 </ul></dd>
 </dl>
@@ -201,9 +201,9 @@ that creates all views with a default div tag.</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js">backbone.viewmanager.js</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js">backbone.composer.js</a>
 <span>, </span>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js#L41">lineno 41</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js#L41">lineno 41</a>
 </li>
 </ul></dd>
 </dl>
@@ -220,9 +220,9 @@ removed as a result of the parent view rerendering</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js">backbone.viewmanager.js</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js">backbone.composer.js</a>
 <span>, </span>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js#L123">lineno 123</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js#L123">lineno 123</a>
 </li>
 </ul></dd>
 </dl>
@@ -238,9 +238,9 @@ removed as a result of the parent view rerendering</p>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js">backbone.viewmanager.js</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js">backbone.composer.js</a>
 <span>, </span>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js#L222">lineno 222</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js#L222">lineno 222</a>
 </li>
 </ul></dd>
 </dl>
@@ -285,9 +285,9 @@ that the view is attached is managed by something other than Backbone</p></td>
 <dt class="tag-source">Source:</dt>
 <dd class="tag-source"><ul class="dummy">
 <li>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js">backbone.viewmanager.js</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js">backbone.composer.js</a>
 <span>, </span>
-<a href="https://github.com/nnance/backbone-viewmanager/blob/master/backbone.viewmanager.js#L74">lineno 74</a>
+<a href="https://github.com/nnance/backbone-composer/blob/master/backbone.composer.js#L74">lineno 74</a>
 </li>
 </ul></dd>
 </dl>
