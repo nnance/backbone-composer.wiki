@@ -1,5 +1,5 @@
 ## <a name="overview"></a>Overview
-Composer enhances the existing Backbone.View classs with a simple API without altering its' existing behavior.  To this point there are two significant aspects of the plugin important to understand.
+Composer enhances the existing Backbone.View class with a simple API without altering its' existing behavior.  To this point there are two significant aspects of the plugin important to understand.
 
 * [Rendering](#rendering)
 * [Subviews](#subviews)
