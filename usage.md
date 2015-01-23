@@ -81,10 +81,12 @@ showItems: function() {
 ```
 By calling addSubView with view option it will automatically call render on the view and start tracking it.  A shown event will be fired on the subview once it has been added to the parent view DOM.  
 
-A selector can be included in the option object to identify where in the parent the new view should be added.  These options include: 'prepend', 'before', 'after' or 'append'(default).  For example:
+A selector can be included in the option object to identify where in the parent the new view should be added: a selector, jQuery object, or element.
+
+These location how to place the new view within the selector. Options include: 'prepend', 'before', 'after' or 'append'(default).  For example:
 ```
 var view = new ItemView({model: this.model});
-this.addSubView({view: view, selector: 'prepend'});
+this.addSubView({view: view, selector: '.container', location: 'prepend'});
 ```
 
 An onShow function can be implemented on the view to handle any required post processing needed after the view has been added to the parents DOM.
